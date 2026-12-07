@@ -7,13 +7,13 @@
     <title>Boney &amp; Ruth — Wedding Invitation · Gulnaar</title>
     <meta
       name="description"
-      content="Blessed by His Grace and Guided by His Providence, Mr. M T Abraham &amp; Mrs. Susan Abraham warmly invite you to the wedding celebration of Boney Mathews Abraham and Ruth Karimalathu Aby on Monday, 11 January 2027."
+      content="Together with our families, Boney Mathews Abraham and Ruth Karimalathu Aby warmly invite you to our wedding celebration on 11 January 2027."
     />
 
     <meta property="og:title" content="Boney &amp; Ruth — Wedding Invitation" />
     <meta
       property="og:description"
-      content="Blessed by His Grace and Guided by His Providence, Mr. M T Abraham &amp; Mrs. Susan Abraham warmly invite you to the wedding celebration of Boney Mathews Abraham and Ruth Karimalathu Aby on Monday, 11 January 2027."
+      content="Together with our families, Boney Mathews Abraham and Ruth Karimalathu Aby warmly invite you to our wedding celebration on 11 January 2027."
     />
     <meta property="og:type" content="website" />
 
@@ -24,18 +24,17 @@
     <link rel="stylesheet" href="assets/css/styles.css?v=2" />
     <link rel="stylesheet" href="assets/css/v2.css?v=2" />
     <link rel="stylesheet" href="assets/css/v3-motion.css?v=3.3" />
-    <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.2" />
+    <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.3" />
     <link rel="stylesheet" href="assets/css/v5-playback.css?v=5" />
 
-    
-    <script src="assets/js/config.js?v=branding-1" defer></script>
+    <script src="assets/js/config.js?v=branding-2" defer></script>
     <script src="assets/js/app.js" defer></script>
     <script src="assets/js/v3-motion.js?v=3" defer></script>
     <script src="assets/js/v5-playback.js?v=5.2" defer></script>
-  <style>/* former Arabic text slots now hold English */.bismillah,.dua,.rs-dua,.rs-arabic,[lang="ar"],[dir="rtl"]{direction:ltr!important;unicode-bidi:normal!important}</style>
-  <meta name="invitation-design" content="Gulnaar" />
-  <link rel="stylesheet" href="../collection-branding.css?v=1" />
-</head>
+    <style>/* former Arabic text slots now hold English */.bismillah,.dua,.rs-dua,.rs-arabic,[lang="ar"],[dir="rtl"]{direction:ltr!important;unicode-bidi:normal!important}</style>
+    <meta name="invitation-design" content="Gulnaar" />
+    <link rel="stylesheet" href="../collection-branding.css?v=1" />
+  </head>
 
   <body class="intro-locked">
     <main id="invitation">
@@ -51,7 +50,6 @@
         <span id="musicLabel">Music</span>
       </button>
 
-      
       <section
         id="hero"
         class="hero is-closed"
@@ -76,26 +74,22 @@
 
         <div class="hero-content">
           <p class="hero-scripture" data-bind="copy.scripture"></p>
-          <div class="hero-divider"><span>✦</span></div>
           <p class="hero-welcome" data-bind="copy.welcomeLine"></p>
 
-          <div class="couple-names">
+          <div class="couple-names couple-names--hero">
             <div>
               <h1 id="groomName"></h1>
-              <p data-bind="couple.groom.relation"></p>
-              <small data-bind="couple.groom.parents"></small>
             </div>
 
             <span class="name-ampersand">&amp;</span>
 
             <div>
               <h1 id="brideName"></h1>
-              <p data-bind="couple.bride.relation"></p>
-              <small data-bind="couple.bride.parents"></small>
             </div>
           </div>
 
           <p class="hero-invitation" data-bind="copy.invitation"></p>
+          <div class="hero-divider" aria-hidden="true"><span>✦</span></div>
           <p class="hero-closing" data-bind="copy.heroClosing"></p>
 
           <a class="scroll-cue" href="index.html#welcome">
@@ -109,12 +103,33 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      
       <section id="welcome" class="welcome-section section-pad">
         <div class="section-shell welcome-shell">
           <div class="welcome-copy reveal">
-            <h2 data-bind="copy.welcomeTitle"></h2>
-            <p data-bind="copy.welcomeBody"></p>
+            <h2 data-bind="copy.welcomeTitle">Our Families</h2>
+
+            <div class="families-grid">
+              <div class="family-card">
+                <h3 data-bind="couple.groom.name">Boney Mathews Abraham</h3>
+                <span class="family-relation" data-bind="couple.groom.relation">S/O</span>
+                <p class="family-parents" data-bind="couple.groom.parents">
+                  Mr. M T Abraham &amp; Mrs. Susan Abraham
+                  (Karimkuttiyil House, Angadi, Ranni)
+                </p>
+              </div>
+
+              <div class="family-divider" aria-hidden="true"></div>
+
+              <div class="family-card">
+                <h3 data-bind="couple.bride.name">Ruth Karimalathu Aby</h3>
+                <span class="family-relation" data-bind="couple.bride.relation">D/O</span>
+                <p class="family-parents" data-bind="couple.bride.parents">
+                  Mr. Aby K. Jacob &amp; Mrs. Merina K. Aby
+                  (Karimalathu House, Kumbanad)
+                </p>
+              </div>
+            </div>
+
             <div id="welcomeSignature" class="signature"></div>
           </div>
         </div>
@@ -124,7 +139,6 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      
       <section id="date" class="scratch-section section-pad">
         <div class="section-shell">
           <header class="section-heading reveal">
@@ -178,30 +192,6 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      
-      <section class="gallery-section section-pad" aria-label="Gallery">
-        <div class="section-shell">
-          <header class="section-heading reveal">
-            <span class="eyebrow">Our story</span>
-            <h2>Moments, softly held</h2>
-            <span class="ornament" aria-hidden="true"><i></i></span>
-          </header>
-
-          <div id="galleryFrame" class="gallery-frame reveal">
-            <div id="gallerySlides"></div>
-            <span class="gallery-corner gallery-corner-a" aria-hidden="true"></span>
-            <span class="gallery-corner gallery-corner-b" aria-hidden="true"></span>
-          </div>
-
-          <div id="galleryDots" class="gallery-dots reveal" aria-label="Choose gallery image"></div>
-        </div>
-      </section>
-
-      <div class="floral-divider" aria-hidden="true">
-        <img src="assets/images/floral-divider-v2.webp" alt="" />
-      </div>
-
-      
       <section class="countdown-section section-pad">
         <div class="section-shell countdown-shell">
           <header class="section-heading reveal">
@@ -216,7 +206,6 @@
             <div><strong id="countdownMinutes">00</strong><span>minutes</span></div>
             <div><strong id="countdownSeconds">00</strong><span>seconds</span></div>
           </div>
-
         </div>
       </section>
 
@@ -224,7 +213,6 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      
       <section class="program-section section-pad">
         <div class="section-shell program-shell">
           <header class="section-heading reveal">
@@ -241,7 +229,6 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      
       <section class="venue-section section-pad">
         <div class="section-shell">
           <header class="section-heading reveal">
@@ -286,7 +273,7 @@
             </div>
 
             <div class="venue-card reveal">
-              <span class="eyebrow">Reception · 6:00 PM Onwards</span>
+              <span class="eyebrow">Reception · 6:00 PM (Onwards)</span>
 
               <div class="venue-divider" aria-hidden="true">
                 <span>✦</span>
@@ -294,7 +281,7 @@
 
               <h2>Valayanattu Auditorium, Ranni</h2>
 
-              <p>Reception · 11 January 2027 | 6:00 PM Onwards</p>
+              <p>Wedding Reception · 11 January 2027 | 6:00 PM (Onwards)</p>
 
               <div class="venue-qr-wrap">
                 <img
@@ -325,146 +312,37 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      
-      <section class="dress-section section-pad">
-        <div class="section-shell dress-shell">
-          <div class="dress-copy reveal">
-            <span class="eyebrow">Dress code</span>
-            <h2 data-bind="dressCode.title"></h2>
-            <p data-bind="dressCode.description"></p>
-          </div>
-
-          <div id="dressPalette" class="palette reveal" aria-label="Suggested colour palette"></div>
-        </div>
-      </section>
-
-      <div class="floral-divider" aria-hidden="true">
-        <img src="assets/images/floral-divider-v2.webp" alt="" />
-      </div>
-
-      
-      <section class="events-section section-pad">
-        <div class="section-shell">
-          <header class="section-heading reveal">
-            <span class="eyebrow">The Festivities</span>
-            <h2>Days filled with joy</h2>
-            <span class="ornament" aria-hidden="true"><i></i></span>
-          </header>
-
-          <div id="preWeddingEvents" class="event-list reveal"></div>
-
-          <div class="cta-row reveal">
-            <button id="addAllCal" class="calendar-cta" type="button" data-cal-icon>
-              Add wedding &amp; reception to calendar
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <div class="floral-divider" aria-hidden="true">
-        <img src="assets/images/floral-divider-v2.webp" alt="" />
-      </div>
-
-      
       <section class="gifts-section section-pad">
         <div class="gift-bloom" aria-hidden="true"><i></i><i></i><i></i></div>
 
         <div class="gift-copy reveal">
           <span class="eyebrow">With all our hearts</span>
-          <h2>Your presence is our present</h2>
+          <h2>Your presence is our greatest gift</h2>
           <p><span data-bind="copy.gifts"></span></p>
+          <p class="gifts-compliments" data-bind="copy.compliments"></p>
         </div>
       </section>
-
-      <div class="floral-divider" aria-hidden="true">
-        <img src="assets/images/floral-divider-v2.webp" alt="" />
-      </div>
-
-      
-      <section class="rsvp-section section-pad">
-        <div class="section-shell rsvp-shell">
-          <header class="section-heading reveal">
-            <span class="eyebrow">Your response</span>
-            <h2>Kindly RSVP</h2>
-            <span class="ornament" aria-hidden="true"><i></i></span>
-          </header>
-
-          <form id="rsvpForm" class="rsvp-form reveal" novalidate>
-            <label>
-              <span>Name</span>
-              <input id="rsvpName" type="text" required autocomplete="name" />
-            </label>
-
-            <label>
-              <span>Email</span>
-              <input id="rsvpEmail" type="email" autocomplete="email" />
-            </label>
-
-            <label>
-              <span>Attendance</span>
-              <select id="rsvpAttendance" required></select>
-            </label>
-
-            <label>
-              <span>Number of guests</span>
-              <select id="rsvpGuests"></select>
-            </label>
-
-            <label class="form-wide">
-              <span>Message</span>
-              <textarea id="rsvpNote" rows="3"></textarea>
-            </label>
-
-            <div class="form-footer form-wide">
-              <div>
-                <p data-bind="rsvp.deadline"></p>
-                <small data-bind="rsvp.contact"></small>
-              </div>
-              <button type="submit" class="primary-button">Send RSVP</button>
-            </div>
-          </form>
-
-          <div id="rsvpSuccess" class="rsvp-success reveal" hidden>
-            <span class="eyebrow">Thank you!</span>
-            <h3>Your response has been received</h3>
-            <p>We look forward to celebrating with you. Thank you!</p>
-            <button id="editRsvp" class="text-button" type="button">
-              Edit your response
-            </button>
-          </div>
-        </div>
-      </section>
-
-      <div class="floral-divider" aria-hidden="true">
-        <img src="assets/images/floral-divider-v2.webp" alt="" />
-      </div>
-
-      
-      <footer class="closing-section">
-        <div class="closing-arch reveal">
-          <span class="ornament light" aria-hidden="true"><i></i></span>
-
-          <p class="bismillah closing-quote" data-bind="copy.dua"></p>
-          <p class="dua-translation" data-bind="copy.duaTranslation"></p>
-
-          <h2 data-bind="copy.closing"></h2>
-          <div id="closingNames" class="closing-names"></div>
-          <small id="closingDetails"></small>
-          <p class="closing-compliments" data-bind="copy.compliments"></p>
-        </div>
-      </footer>
     </main>
-  <script>
-/* Ceremony icon: two interlocking rings (fills icon slots the built-in set leaves empty) */
-(function(){var svg='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="19" cy="29" r="10"/><circle cx="29" cy="29" r="10"/><path d="M29 15.5l-3-3.5 3-3 3 3z"/></svg>';
-function fill(){document.querySelectorAll('#preWeddingEvents article').forEach(function(a){if(a.querySelector('.event-icon'))return;var h=a.querySelector('h3');if(!h)return;var s=document.createElement('span');s.className='event-icon';s.setAttribute('aria-hidden','true');s.innerHTML=svg;a.insertBefore(s,h);});}
-function orderNames(){var html='Boney <span>&amp;</span> Ruth';var w=document.getElementById('welcomeSignature');var c=document.getElementById('closingNames');if(w&&w.textContent.trim()&&w.dataset.ordered!=='1'){w.dataset.ordered='1';w.innerHTML=html;}if(c&&c.textContent.trim()&&c.dataset.ordered!=='1'){c.dataset.ordered='1';c.innerHTML=html;}}
-new MutationObserver(function(){fill();orderNames();}).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',function(){fill();orderNames();});})();
-</script>
-  <footer class="collection-signature collection-signature--velvet" aria-label="Gulnaar invitation design" style="--signature-ink:#f0d4ac;--signature-paper:#381b23">
-    <span class="collection-signature__rule" aria-hidden="true"></span>
-    <span class="collection-signature__name">Gulnaar</span>
-    <span class="collection-signature__line">A celebration in velvet</span>
-  </footer>
-</body>
+
+    <script>
+      (function(){
+        function orderNames(){
+          var html='Boney <span>&amp;</span> Ruth';
+          var w=document.getElementById('welcomeSignature');
+          if(w&&w.textContent.trim()&&w.dataset.ordered!=='1'){
+            w.dataset.ordered='1';
+            w.innerHTML=html;
+          }
+        }
+        new MutationObserver(orderNames).observe(document.documentElement,{childList:true,subtree:true});
+        document.addEventListener('DOMContentLoaded',orderNames);
+      })();
+    </script>
+
+    <footer class="collection-signature collection-signature--velvet" aria-label="Gulnaar invitation design" style="--signature-ink:#f0d4ac;--signature-paper:#381b23">
+      <span class="collection-signature__rule" aria-hidden="true"></span>
+      <span class="collection-signature__name">Gulnaar</span>
+      <span class="collection-signature__line">A celebration in velvet</span>
+    </footer>
+  </body>
 </html>
