@@ -65,6 +65,7 @@ window.INVITATION_CONFIG = {
     "address": "Wedding Reception · 11 January 2027 | 6:00 PM (Onwards)",
     "mapUrl": "https://maps.app.goo.gl/mxmwEKJeEGN8fgUY6?g_st=iw"
   },
+  "dressCode": {},
   "preWeddingEvents": [
     {
       "name": "Wedding Ceremony",
@@ -87,6 +88,7 @@ window.INVITATION_CONFIG = {
       "mapLink": "https://maps.app.goo.gl/mxmwEKJeEGN8fgUY6?g_st=iw"
     }
   ],
+  "rsvp": {},
   "theme": {
     "ivory": "#F1E3CE",
     "plum": "#3A070C",
