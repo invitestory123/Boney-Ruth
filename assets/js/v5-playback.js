@@ -67,15 +67,36 @@
   };
   // External pauses can leave the original app's private boolean stale.
   // Own this control and decide from the media element on every gesture.
+  const hero = document.querySelector('#hero');
+  let wantsPlay = false;
+  if (hero) hero.addEventListener('click', () => { wantsPlay = true; });
   button.addEventListener('click', event => {
     event.preventDefault();
     event.stopImmediatePropagation();
     if (audio.paused || audio.ended) {
+      wantsPlay = true;
       const attempt = audio.play();
       if (attempt && typeof attempt.catch === 'function') attempt.catch(sync);
-    } else audio.pause();
+    } else {
+      wantsPlay = false;
+      audio.pause();
+    }
     sync();
   }, true);
+  let fallbackUsed = false;
+  audio.addEventListener('error', () => {
+    if (fallbackUsed) return;
+    const src = audio.currentSrc || audio.getAttribute('src') || '';
+    if (/\.mpeg(\?|$)/i.test(src)) {
+      fallbackUsed = true;
+      audio.src = './media/boney.mp3';
+      audio.load();
+      if (wantsPlay) {
+        const attempt = audio.play();
+        if (attempt && typeof attempt.catch === 'function') attempt.catch(sync);
+      }
+    }
+  });
   ['play', 'playing', 'pause', 'ended', 'emptied', 'error'].forEach(event => audio.addEventListener(event, sync));
   window.addEventListener('pageshow', sync);
   sync();

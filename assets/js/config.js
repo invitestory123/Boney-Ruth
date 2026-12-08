@@ -39,7 +39,7 @@ window.INVITATION_CONFIG = {
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
     "introPoster": "./assets/images/opening-poster-v3.webp",
-    "music": "./media/boney.mp3",
+    "music": "./1.mpeg",
     "gallery": []
   },
   "program": [
