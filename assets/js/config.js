@@ -26,8 +26,7 @@ window.INVITATION_CONFIG = {
     "heroClosing": "11 January 2027",
     "welcomeTitle": "Our Families",
     "welcomeBody": "",
-    "gifts": "Your prayers, love and warm wishes mean the world to us. We joyfully invite each of you to share in our happiness and celebrate this blessed day together.",
-    "compliments": "With best compliments from: Kiran, Bigina, Abigail & Zane"
+    "gifts": "Your prayers, love and warm wishes mean the world to us. We joyfully invite each of you to share in our happiness and celebrate this blessed day together."
   },
   "wedding": {
     "isoDate": "2027-01-11T16:00:00+05:30",
@@ -40,7 +39,7 @@ window.INVITATION_CONFIG = {
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
     "introPoster": "./assets/images/opening-poster-v3.webp",
-    "music": "./boney.mpeg",
+    "music": "./media/boney.mp3",
     "gallery": []
   },
   "program": [
